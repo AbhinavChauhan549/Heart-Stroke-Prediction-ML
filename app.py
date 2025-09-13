@@ -24,7 +24,7 @@ oldpeak = st.slider("Oldpeak (ST Depression)", 0.0, 6.0, 1.0)
 st_slope = st.selectbox("ST Slope", ["Up", "Flat", "Down"])
 
 # When Predict is clicked
-if st.button("Predict"):
+if st.button("Predict"): 
 
     # Create a raw input dictionary
     raw_input = {
